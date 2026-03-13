@@ -1,0 +1,77 @@
+.page {
+  display: grid;
+  gap: 1rem;
+}
+
+.page h1 {
+  margin: 0;
+}
+
+.note {
+  margin: 0;
+  color: var(--color-text-secondary);
+}
+
+.list {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.item {
+  border: 1px solid var(--color-border);
+  border-radius: 0.9rem;
+  background: #fff;
+  padding: 0.85rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+}
+
+.item h3 {
+  margin: 0;
+}
+
+.item p {
+  margin: 0.25rem 0 0;
+  color: var(--color-text-secondary);
+}
+
+.controls {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.controls button {
+  border: none;
+  border-radius: 0.66rem;
+  padding: 0.55rem 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.approve {
+  background: #16a34a;
+  color: #fff;
+}
+
+.reject {
+  background: #dc2626;
+  color: #fff;
+}
+
+@media (max-width: 760px) {
+  .item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .controls {
+    width: 100%;
+  }
+
+  .controls button {
+    min-height: 44px;
+    flex: 1;
+  }
+}

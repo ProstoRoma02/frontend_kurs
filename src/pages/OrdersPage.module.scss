@@ -1,0 +1,42 @@
+.page {
+  display: grid;
+  gap: 1rem;
+}
+
+.page h1 {
+  margin: 0;
+}
+
+.list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.item {
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 0.95rem;
+  padding: 0.9rem;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.top h3 {
+  margin: 0;
+}
+
+.status {
+  color: var(--color-primary-dark);
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.item p {
+  margin: 0.35rem 0 0;
+  color: var(--color-text-secondary);
+}
